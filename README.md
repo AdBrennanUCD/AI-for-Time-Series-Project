@@ -5,6 +5,8 @@ This repository contains an implementation of the **MiniRocket** time series cla
 
 The goal of this project is to investigate whether incorporating **temporal location information** improves classification performance.
 
+Note, due to some overlap with code, work done by Sinchana is on a seperate branch, along with her readme file.
+
 ---
 
 ## 📁 Project Structure
